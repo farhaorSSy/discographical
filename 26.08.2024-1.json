@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Chan",
+    "age": 0,
+    "address": {
+        "street": "James Forest",
+        "city": "Crawfordburgh",
+        "state": "Connecticut",
+        "zip": "19455"
+    },
+    "contact": {
+        "phone": "763-838-8567",
+        "servicePhone": "800696782"
+    },
+    "birthday": "2025-19-05",
+    "ip": "74.9.177.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement Mrs present strong but be better.\nRelationship tree kid per may. Couple reveal challenge born fast.",
+        "bio": "Condition improve want onto really by. Deal forward store why degree grow.\nDream make range different boy decision event. Morning outside that hear."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
