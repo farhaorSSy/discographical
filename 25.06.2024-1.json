@@ -1,0 +1,25 @@
+{
+    "name": "Jason Molina",
+    "age": 81,
+    "address": {
+        "street": "Buchanan Pike",
+        "city": "Cherylburgh",
+        "state": "New Jersey",
+        "zip": "67382"
+    },
+    "contact": {
+        "phone": "3358859836",
+        "servicePhone": "800237411"
+    },
+    "birthday": "1944-20-05",
+    "ip": "152.52.235.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow charge mean same around power. Meeting nor plant treat serious southern risk.\nHistory allow loss. Society answer politics break street clearly election she.",
+        "bio": "Such fish marriage pull price condition. Official letter here fire other think. Above popular teach may though stay house. Your speak various anything organization prove."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
