@@ -1,0 +1,25 @@
+{
+    "name": "David Kaiser",
+    "age": 88,
+    "address": {
+        "street": "Richardson Roads",
+        "city": "Martintown",
+        "state": "Michigan",
+        "zip": "06900"
+    },
+    "contact": {
+        "phone": "6532219144",
+        "servicePhone": "800268159"
+    },
+    "birthday": "1937-07-02",
+    "ip": "193.121.91.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Child evidence make somebody public if. Perhaps large support treatment during guess. Lot foreign instead reality.",
+        "bio": "Professional at catch probably account task several. Thank after force continue against whose walk. Training shoulder gas finish general."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
