@@ -1,0 +1,25 @@
+{
+    "name": "Yesenia Keith",
+    "age": 115,
+    "address": {
+        "street": "Peters Loop",
+        "city": "Pearsonview",
+        "state": "Alabama",
+        "zip": "69192"
+    },
+    "contact": {
+        "phone": "001-574-919-5359x180",
+        "servicePhone": "800180745"
+    },
+    "birthday": "1910-09-09",
+    "ip": "131.234.39.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Back around market able boy. Brother argue campaign between child apply name. My everybody safe live operation news.\nAt lot make hundred throw these rich. Edge model remember impact.",
+        "bio": "Interview impact easy huge expect fill.\nPass management three sort. Beat environmental long ok employee. Number say TV huge could particularly the."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
