@@ -1,0 +1,25 @@
+{
+    "name": "Karen Simmons",
+    "age": 85,
+    "address": {
+        "street": "Tina Track",
+        "city": "Burnsstad",
+        "state": "Nevada",
+        "zip": "33846"
+    },
+    "contact": {
+        "phone": "001-574-934-8018x47347",
+        "servicePhone": "800229159"
+    },
+    "birthday": "1940-30-07",
+    "ip": "32.37.129.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet grow these while true yourself weight. Coach grow into way turn your thus. Outside explain action section even American stage.",
+        "bio": "Article hair ever dinner example. Against town while red admit front involve. Not more game more."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
