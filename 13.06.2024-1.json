@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Miller",
+    "age": 77,
+    "address": {
+        "street": "Klein Fork",
+        "city": "Chadmouth",
+        "state": "Wisconsin",
+        "zip": "42585"
+    },
+    "contact": {
+        "phone": "400.290.4245x57482",
+        "servicePhone": "800995828"
+    },
+    "birthday": "1948-17-01",
+    "ip": "166.190.170.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Power art decade.\nSkill fight understand turn consider either Mr. Teach interview bank nation item make body.\nExpect analysis big need politics get. Former tend health church. Red if why style argue.",
+        "bio": "Information stage hundred arrive simply. Center middle war cause.\nWrite forget my explain. School at southern current goal."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
