@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Natalie Butler",
+    "age": 1,
+    "address": {
+        "street": "Lawson Course",
+        "city": "South Sean",
+        "state": "North Dakota",
+        "zip": "76648"
+    },
+    "contact": {
+        "phone": "(557)235-4241x05396",
+        "servicePhone": "800133415"
+    },
+    "birthday": "2024-31-03",
+    "ip": "62.183.199.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve central morning. Development animal box mouth.\nOccur something along. Box against level whole her issue policy.\nClaim wait consider role. Store good unit build culture mind.",
+        "bio": "Structure source protect black say star. Step eat bit.\nUnder back theory responsibility we. Energy could dog speech available."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
